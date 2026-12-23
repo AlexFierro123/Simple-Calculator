@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="calculator" aria-label="Simple Calculator">
+      <header class="calc-header">
+        <span class="calc-title">Calculator</span>
+        <button
+          id="theme-toggle"
+          class="theme-btn"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Toggle color theme"
+        >
+          Theme
+        </button>
+      </header>
+
+      <div class="display" role="region" aria-label="Calculator display">
+        <div id="expression" class="expression" aria-live="off"></div>
+        <output id="result" class="result" aria-live="polite">0</output>
+      </div>
+
+      <div class="keypad" role="group" aria-label="Calculator keypad">
+        <button type="button" class="key key-util key-span-2" data-action="clear" id="clear-btn">AC</button>
+        <button type="button" class="key key-util" data-action="sign" aria-label="Toggle sign">±</button>
+        <button type="button" class="key key-util" data-action="percent" aria-label="Percent">%</button>
+
+        <button type="button" class="key key-util" data-action="open-paren" aria-label="Open bracket">(</button>
+        <button type="button" class="key key-util" data-action="close-paren" aria-label="Close bracket">)</button>
+        <button type="button" class="key key-util" data-action="backspace" aria-label="Backspace">⌫</button>
+        <button type="button" class="key key-op" data-operator="/" aria-label="Divide">÷</button>
+
+        <button type="button" class="key" data-digit="7">7</button>
+        <button type="button" class="key" data-digit="8">8</button>
+        <button type="button" class="key" data-digit="9">9</button>
+        <button type="button" class="key key-op" data-operator="*" aria-label="Multiply">×</button>
+
+        <button type="button" class="key" data-digit="4">4</button>
+        <button type="button" class="key" data-digit="5">5</button>
+        <button type="button" class="key" data-digit="6">6</button>
+        <button type="button" class="key key-op" data-operator="-" aria-label="Subtract">−</button>
+
+        <button type="button" class="key" data-digit="1">1</button>
+        <button type="button" class="key" data-digit="2">2</button>
+        <button type="button" class="key" data-digit="3">3</button>
+        <button type="button" class="key key-op" data-operator="+" aria-label="Add">+</button>
+
+        <button type="button" class="key key-span-2" data-digit="0">0</button>
+        <button type="button" class="key" data-action="decimal" aria-label="Decimal point">.</button>
+        <button type="button" class="key key-equals" data-action="equals" aria-label="Equals">=</button>
+      </div>
+
+      <p class="hint">Keyboard: 0–9, ( ), +, −, *, /, %, Enter, Backspace, Esc</p>
+    </section>
+  </main>
+
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
